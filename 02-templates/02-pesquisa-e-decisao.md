@@ -45,6 +45,3 @@ COMPARAÇÃO
 
 DECISÃO
 [Como responsável pela decisão sanitária no âmbito do SIF, concluo que a condição clínica no exame ante mortem é o filtro determinante que equilibra o bem-estar animal, a saúde pública e o aproveitamento econômico da matéria-prima]
-
-[O que eu, como responsável pela decisão, concluo?]
-```
