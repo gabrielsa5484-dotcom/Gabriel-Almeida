@@ -48,9 +48,30 @@ Você não precisa instalar nada nem saber programar. Tudo acontece no navegador
 
 ## Minha Entrega
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
+PERGUNTA
+[Qual o tipo de abate e destinação da carcaça de bovinos abatidos em um frigorífico com Inspeção Federal]
 
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
+PESQUISA
+[Decreto n° 9.013/2017]
+
+FONTES E EVIDÊNCIAS
+[Manual de procedimentos de inspeção e fiscalização de bovinos e bubalinos e seus derivados em estabelecimentos sob inspeção federal (SIF)]
+
+CRITÉRIOS
+[Condições dos animais no ante-mortem]
+- [sadios]
+- [mortos]
+- [em sofrimento]
+- [sem sofrimento, mas sem possibilidade de se locomover]
+
+COMPARAÇÃO
+[animais sadios: abate normal e liberação da carcaça]
+[animais mortos: não há abate e incineração da carcaça]
+[animais em sofrimento: abate de emergência imediata e aproveitamento condicional ou condenação da carcaça]
+[animais sem sofrimento, mas sem possibilidade de se locomover: abate de emergência mediato, liberação ou após análise aproveitamento condicional ou condenação]
+
+DECISÃO
+[Como responsável pela decisão sanitária no âmbito do SIF, concluo que a condição clínica no exame ante mortem é o filtro determinante que equilibra o bem-estar animal, a saúde pública e o aproveitamento econômico da matéria-prima]
 
 ### Minha Tarefa Real
 
